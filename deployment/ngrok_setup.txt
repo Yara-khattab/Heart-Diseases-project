@@ -1,0 +1,11 @@
+# Ngrok Deployment Instructions
+
+1. Install Ngrok from https://ngrok.com/download
+2. Open terminal or command prompt.
+3. Navigate to your project folder:
+   cd Heart_Disease_Project
+4. Run your Streamlit app locally:
+   streamlit run ui/app.py
+5. In a new terminal, start Ngrok to create a public link:
+   ngrok http 8501
+6. Copy the "Forwarding" URL from Ngrok and share it for live access to the app.

@@ -1,0 +1,4 @@
+Logistic Regression: Accuracy=0.79, Precision=0.76, Recall=0.81, F1-score=0.78
+Decision Tree: Accuracy=0.99, Precision=0.99, Recall=0.99, F1-score=0.99
+Random Forest: Accuracy=0.99, Precision=0.99, Recall=0.99, F1-score=0.99
+SVM: Accuracy=0.80, Precision=0.81, Recall=0.79, F1-score=0.80
